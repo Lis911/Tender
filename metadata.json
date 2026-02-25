@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Tender Analyzer",
+  "description": "AI-powered analysis of government procurement documents (PDFs) to identify risks and provide participation verdicts.",
+  "requestFramePermissions": []
+}
